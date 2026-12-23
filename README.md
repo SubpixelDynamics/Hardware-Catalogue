@@ -4,7 +4,7 @@ A guide to PC 3D accelerators of the 1990s and early 2000s, the graphics APIs th
 
 [Graphics cards and 86Box](Cards.md) · [SDKs and hardware documentation](SDKs.md) · [Games by rendering API](https://github.com/SubpixelDynamics/Game-Catalogue/blob/main/Rendering-APIs.md)
 
-The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 136 SDKs, interfaces, driver sources and references, including 13 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
+The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 136 SDKs, interfaces, driver sources and references, including 12 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
 
 ## Graphics families
 
@@ -60,7 +60,7 @@ These releases lack a verified full distribution. Some survive as headers, drive
 | 3dfx | [Glide 2.3](SDKs.md#sdk-g23) · [Glide 2.31](SDKs.md#sdk-g231) |
 | S3 | [Savage SDK 3.0](SDKs.md#sdk-s30) · [MeTaL (Deus Ex 1112f)](SDKs.md#sdk-metal) |
 | Matrox | [MGA / MGABIND SDK](SDKs.md#sdk-mga) |
-| Rendition | [Speedy3D Sep 1996](SDKs.md#sdk-spd9) · [RRedline (Darkstar)](SDKs.md#sdk-rrdark) · [REND.7z engineering archive](SDKs.md#sdk-rend) |
+| Rendition | [Speedy3D Sep 1996](SDKs.md#sdk-spd9) · [RRedline (Darkstar)](SDKs.md#sdk-rrdark) |
 | Creative | [CGL (Wipeout JEDA)](SDKs.md#sdk-jeda) · [CGL January 1996](SDKs.md#sdk-cgl) · [CGL 1.70](SDKs.md#sdk-c170) |
 | PowerVR | [PowerSGL 1.15](SDKs.md#sdk-sg115) · [Series 1 Developer CD](SDKs.md#sdk-sgcd) · [SGL2 2.1](SDKs.md#sdk-sg2) · [Series 2 SDK](SDKs.md#sdk-sg2kit) |
 | NVIDIA | [NVSDK 5.0](SDKs.md#sdk-nv5) |
