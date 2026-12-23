@@ -4,7 +4,7 @@ A guide to PC 3D accelerators of the 1990s and early 2000s, the graphics APIs th
 
 [Graphics cards and 86Box](Cards.md) · [SDKs and hardware documentation](SDKs.md) · [Games by rendering API](https://github.com/SubpixelDynamics/Game-Catalogue/blob/main/Rendering-APIs.md)
 
-The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 126 SDKs, interfaces, driver sources and references, including 17 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
+The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 126 SDKs, interfaces, driver sources and references, including 16 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
 
 ## Graphics families
 
@@ -65,4 +65,4 @@ These releases lack a verified full distribution. Some survive as headers, drive
 | PowerVR | [PowerSGL 1.15](SDKs.md#sdk-sg115) · [Series 1 Developer CD](SDKs.md#sdk-sgcd) · [SGL2 2.1](SDKs.md#sdk-sg2) · [Series 2 SDK](SDKs.md#sdk-sg2kit) |
 | NVIDIA | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081) · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083) · [NVSDK 5.0](SDKs.md#sdk-nv5) · [NVSDK 5.1](SDKs.md#sdk-nv51) |
 | 3Dlabs | [GLINT development SDK](SDKs.md#sdk-gsdk) · [PERMEDIA development SDK](SDKs.md#sdk-psdk) |
-| Engines and middleware | [RenderWare 1.3 BBS distribution](SDKs.md#sdk-rw13) · [RenderWare 1.35 FCS](SDKs.md#sdk-rw135) · [RenderWare 2.0](SDKs.md#sdk-rw20) · [RenderWare 2.1](SDKs.md#sdk-rw21) |
+| Engines and middleware | [RenderWare 1.35 FCS](SDKs.md#sdk-rw135) · [RenderWare 2.0](SDKs.md#sdk-rw20) · [RenderWare 2.1](SDKs.md#sdk-rw21) |
