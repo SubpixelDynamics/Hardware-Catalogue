@@ -4,7 +4,7 @@ A guide to PC 3D accelerators of the 1990s and early 2000s, the graphics APIs th
 
 [Graphics cards and 86Box](Cards.md) · [SDKs and hardware documentation](SDKs.md) · [Games by rendering API](https://github.com/SubpixelDynamics/Game-Catalogue/blob/main/Rendering-APIs.md)
 
-The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 132 SDKs, interfaces, driver sources and references, including 15 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
+The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 133 SDKs, interfaces, driver sources and references, including 15 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
 
 ## Graphics families
 
