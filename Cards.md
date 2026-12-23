@@ -130,15 +130,15 @@ The default PCX2 model follows the Matrox m3D. The Apocalypse 3Dx shares its pro
 
 ## NVIDIA
 
-NVlib targets NV1. RIVA and GeForce use driver interfaces. The NVSDK 5.x samples have individual requirements.
+NVlib targets NV1. The 0.81 and 0.83 beta discs supply RIVA 128, 128ZX and TNT drivers. Their board links describe disc coverage. The bump samples target TNT and have not been tested on hardware. The NVSDK 5.x samples have individual requirements.
 
 | Board or processor | SDKs, drivers and references | 86Box |
 | --- | --- | --- |
 | <a id="gpu-nv"></a>**NV1 — Diamond Edge 3D**<br>NVlib | [NV1 SDK / NVlib 1.50](SDKs.md#sdk-nv1)<br>[DirectX 2.0](SDKs.md#sdk-dx2)? | 🔴 Unavailable |
 | <a id="gpu-st"></a>**SGS-Thomson STG2000**<br>NVlib | [NV1 SDK / NVlib 1.50](SDKs.md#sdk-nv1)† | 🔴 Unavailable |
-| <a id="gpu-riva"></a>**RIVA 128**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081)† · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)†<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
-| <a id="gpu-zx"></a>**RIVA 128ZX**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081)† · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)†<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
-| <a id="gpu-tnt"></a>**RIVA TNT**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081)† · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)†<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [DirectX 6.0](SDKs.md#sdk-dx6)† · [DirectX 6.1](SDKs.md#sdk-dx61)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
+| <a id="gpu-riva"></a>**RIVA 128**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081) · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
+| <a id="gpu-zx"></a>**RIVA 128ZX**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081) · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
+| <a id="gpu-tnt"></a>**RIVA TNT**<br>Direct3D / OpenGL | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081) · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083)<br>[DirectX 5.0](SDKs.md#sdk-dx5)† · [DirectX 6.0](SDKs.md#sdk-dx6)† · [DirectX 6.1](SDKs.md#sdk-dx61)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
 | <a id="gpu-tnt2"></a>**RIVA TNT2**<br>Direct3D / OpenGL | [DirectX 5.0](SDKs.md#sdk-dx5)† · [DirectX 6.0](SDKs.md#sdk-dx6)† · [DirectX 6.1](SDKs.md#sdk-dx61)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
 | <a id="gpu-gf"></a>**GeForce 256**<br>Direct3D / OpenGL | [DirectX 7.0](SDKs.md#sdk-dx7)† · [Microsoft OpenGL 1.1](SDKs.md#sdk-ogl)† · [GLU / GLAUX (Win32 1.1 kit)](SDKs.md#sdk-glu)† | 🔴 Unavailable |
 

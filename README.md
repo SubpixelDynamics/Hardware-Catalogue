@@ -63,6 +63,6 @@ These releases lack a verified full distribution. Some survive as headers, drive
 | Rendition | [Speedy3D Sep 1996](SDKs.md#sdk-spd9) · [RRedline Apr 1997 build 3221](SDKs.md#sdk-rr97) · [RRedline (Darkstar)](SDKs.md#sdk-rrdark) · [REND.7z engineering archive](SDKs.md#sdk-rend) |
 | Creative | [CGL (Wipeout JEDA)](SDKs.md#sdk-jeda) · [CGL January 1996](SDKs.md#sdk-cgl) · [CGL 1.70](SDKs.md#sdk-c170) |
 | PowerVR | [PowerSGL 1.15](SDKs.md#sdk-sg115) · [Series 1 Developer CD](SDKs.md#sdk-sgcd) · [SGL2 2.1](SDKs.md#sdk-sg2) · [Series 2 SDK](SDKs.md#sdk-sg2kit) |
-| NVIDIA | [NVIDIA SDK 0.81 beta](SDKs.md#sdk-nv081) · [NVIDIA SDK 0.83 beta](SDKs.md#sdk-nv083) · [NVSDK 5.0](SDKs.md#sdk-nv5) · [NVSDK 5.1](SDKs.md#sdk-nv51) |
+| NVIDIA | [NVSDK 5.0](SDKs.md#sdk-nv5) · [NVSDK 5.1](SDKs.md#sdk-nv51) |
 | 3Dlabs | [GLINT development SDK](SDKs.md#sdk-gsdk) · [PERMEDIA development SDK](SDKs.md#sdk-psdk) |
 | Engines and middleware | [RenderWare 1.35 FCS](SDKs.md#sdk-rw135) · [RenderWare 2.0](SDKs.md#sdk-rw20) · [RenderWare 2.1](SDKs.md#sdk-rw21) |
