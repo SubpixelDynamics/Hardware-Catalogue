@@ -4,7 +4,7 @@ A guide to PC 3D accelerators of the 1990s and early 2000s, the graphics APIs th
 
 [Graphics cards and 86Box](Cards.md) · [SDKs and hardware documentation](SDKs.md) · [Games by rendering API](https://github.com/SubpixelDynamics/Game-Catalogue/blob/main/Rendering-APIs.md)
 
-The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 126 SDKs, interfaces, driver sources and references, including 15 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
+The [hardware index](Cards.md) covers 101 boards, processors and chip identifiers. The [release index](SDKs.md) covers 129 SDKs, interfaces, driver sources and references, including 15 wanted distributions. Each hardware association links both ways. **†** indicates indirect evidence and **?** marks a candidate.
 
 ## Graphics families
 
@@ -12,7 +12,7 @@ The [hardware index](Cards.md) covers 101 boards, processors and chip identifier
 | --- | --- | --- |
 | [3dfx](Cards.md#3dfx) | Voodoo Graphics, Rush, Voodoo2, Banshee, Velocity, Voodoo3–5 | Glide 2 and 3 |
 | [3Dlabs](Cards.md#3dlabs) | GameGLINT, GLINT, PERMEDIA | Creative CGL, OpenGL, Direct3D |
-| [ATI](Cards.md#ati) | 3D Rage, Rage II, Rage Pro, Rage 128, Radeon | ATI 3D CIF, Direct3D, OpenGL |
+| [ATI](Cards.md#ati) | 3D Rage, Rage II, Rage Pro, Rage 128, Radeon | ATI 3D CIF, Direct3D, OpenGL, RAVE (Macintosh) |
 | [Cirrus Logic](Cards.md#cirrus-logic) | Laguna CL-GD5462 and CL-GD5464 | CGL runtime identifiers |
 | [Creative](Cards.md#creative) | 3D Blaster VLB and PCI | CGL on both, Speedy3D and RRedline on PCI |
 | [Intel](Cards.md#intel) | Intel740 | Direct3D, OpenGL |
